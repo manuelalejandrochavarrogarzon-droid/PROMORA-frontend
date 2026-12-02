@@ -1,0 +1,25 @@
+:root {
+  /* Colores principales PROMORA */
+  --color-primary: #6a11cb;
+  --color-secondary: #ff7a00;
+  --color-lavender: #ede8ff;
+  --color-background: #f8f9fc;
+
+  /* Colores complementarios */
+  --color-dark: #24134f;
+  --color-white: #ffffff;
+  --color-text: #29243a;
+  --color-text-secondary: #626274;
+
+  /* Tipografías */
+  --font-primary: "Poppins", sans-serif;
+  --font-secondary: "Inter", sans-serif;
+
+  /* Bordes */
+  --border-radius-small: 8px;
+  --border-radius-medium: 16px;
+  --border-radius-large: 24px;
+
+  /* Sombras */
+  --shadow-card: 0 4px 15px rgba(36, 19, 79, 0.08);
+}

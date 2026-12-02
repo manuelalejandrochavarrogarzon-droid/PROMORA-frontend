@@ -1,0 +1,235 @@
+.brand-registration {
+  width: 100%;
+  padding: 85px 6%;
+  background: linear-gradient(135deg, #f5f0ff, #ffffff);
+}
+
+.brand-registration__container {
+  max-width: 1300px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 0.85fr;
+  align-items: center;
+  gap: 65px;
+}
+
+/* CONTENIDO */
+
+.brand-registration__eyebrow {
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.brand-registration__title {
+  margin-top: 18px;
+  color: var(--color-dark);
+  font-size: clamp(30px, 4vw, 45px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.brand-registration__title span {
+  color: var(--color-secondary);
+}
+
+.brand-registration__description {
+  max-width: 550px;
+  margin-top: 20px;
+  color: var(--color-text-secondary);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* BENEFICIOS */
+
+.brand-registration__benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 35px;
+}
+
+.merchant-benefit {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.merchant-benefit__icon {
+  width: 55px;
+  height: 55px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: white;
+  border-radius: 15px;
+
+  box-shadow: 0 4px 15px rgba(49, 20, 92, 0.08);
+
+  font-size: 25px;
+}
+
+.merchant-benefit h3 {
+  color: var(--color-dark);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.merchant-benefit p {
+  margin-top: 5px;
+  color: var(--color-text-secondary);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* FORMULARIO */
+
+.merchant-form {
+  padding: 35px;
+
+  background-color: white;
+  border: 1px solid #eee8f7;
+  border-radius: 20px;
+
+  box-shadow: 0 12px 35px rgba(49, 20, 92, 0.08);
+}
+
+.merchant-form__header span {
+  color: var(--color-primary);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.merchant-form__header h3 {
+  margin-top: 10px;
+  color: var(--color-dark);
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.merchant-form__header p {
+  margin-top: 10px;
+  color: var(--color-text-secondary);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* CAMPOS */
+
+.merchant-form__fields {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  margin-top: 25px;
+}
+
+.merchant-form__group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.merchant-form__group label {
+  color: var(--color-dark);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.merchant-form__group label span {
+  color: #999;
+  font-weight: 400;
+}
+
+.merchant-form__group input,
+.merchant-form__group select {
+  width: 100%;
+  height: 45px;
+  padding: 0 13px;
+
+  background-color: #faf9fc;
+  border: 1px solid #e9e3f2;
+  border-radius: 8px;
+
+  color: var(--color-dark);
+  font-family: inherit;
+  font-size: 12px;
+
+  outline: none;
+  transition:
+    border-color 0.3s,
+    box-shadow 0.3s;
+}
+
+.merchant-form__group input:focus,
+.merchant-form__group select:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(101, 23, 181, 0.08);
+}
+
+/* BOTÓN */
+
+.merchant-form__button {
+  width: 100%;
+  padding: 15px;
+
+  background: linear-gradient(135deg, #5416a0, #7619c9);
+  color: white;
+
+  border: none;
+  border-radius: 9px;
+
+  font-size: 13px;
+  font-weight: 800;
+
+  cursor: pointer;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.merchant-form__button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(84, 22, 160, 0.25);
+}
+
+.merchant-form__notice {
+  color: #999;
+  font-size: 10px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 900px) {
+  .brand-registration__container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .merchant-form {
+    max-width: 650px;
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 550px) {
+  .brand-registration {
+    padding: 55px 5%;
+  }
+
+  .merchant-form {
+    padding: 23px;
+  }
+
+  .brand-registration__title {
+    font-size: 30px;
+  }
+}

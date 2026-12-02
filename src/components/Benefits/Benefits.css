@@ -1,0 +1,125 @@
+.benefits {
+  width: 100%;
+  padding: 65px 6%;
+  background-color: var(--color-white);
+}
+
+.benefits__container {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* ENCABEZADO */
+
+.benefits__header {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.benefits__eyebrow {
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.benefits__title {
+  margin-top: 12px;
+
+  color: var(--color-dark);
+  font-family: var(--font-primary);
+  font-size: clamp(25px, 3vw, 35px);
+  font-weight: 800;
+}
+
+.benefits__subtitle {
+  margin-top: 12px;
+
+  color: var(--color-text-secondary);
+  font-size: 15px;
+}
+
+/* TARJETAS */
+
+.benefits__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.benefits__card {
+  min-height: 210px;
+  padding: 28px 20px;
+
+  background-color: var(--color-background);
+  border: 1px solid #f0eafa;
+  border-radius: var(--border-radius-medium);
+
+  text-align: center;
+
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.benefits__card:hover {
+  transform: translateY(-7px);
+  box-shadow: var(--shadow-card);
+}
+
+/* ICONOS */
+
+.benefits__icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: var(--color-lavender);
+  border-radius: 18px;
+
+  font-size: 28px;
+}
+
+/* TEXTOS */
+
+.benefits__card-title {
+  margin-bottom: 10px;
+
+  color: var(--color-dark);
+  font-family: var(--font-primary);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.benefits__card-description {
+  color: var(--color-text-secondary);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 900px) {
+  .benefits__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .benefits {
+    padding: 45px 5%;
+  }
+
+  .benefits__grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .benefits__card {
+    min-height: auto;
+  }
+}

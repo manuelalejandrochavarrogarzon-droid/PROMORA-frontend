@@ -1,0 +1,223 @@
+.favorites-page {
+  width: 100%;
+  min-height: 65vh;
+  padding: 70px 24px 90px;
+  background: #f8f9fc;
+}
+
+.favorites-page__container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.favorites-page__eyebrow {
+  color: #ff7a00;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.favorites-page__title {
+  margin: 12px 0;
+  color: #24203a;
+  font-size: clamp(30px, 5vw, 44px);
+  font-weight: 900;
+}
+
+.favorites-page__title span {
+  color: #6a11cb;
+}
+
+.favorites-page__description {
+  margin-bottom: 35px;
+  color: #777487;
+  font-size: 16px;
+}
+
+.favorites-page__message {
+  padding: 20px;
+  color: #6a11cb;
+  text-align: center;
+}
+
+.favorites-page__message--error {
+  color: #d93025;
+}
+
+.favorites-page__empty {
+  padding: 65px 20px;
+  border: 1px solid #eee9f8;
+  border-radius: 18px;
+  background: #fff;
+  text-align: center;
+}
+
+.favorites-page__empty-icon {
+  color: #6a11cb;
+  font-size: 65px;
+}
+
+.favorites-page__empty h2 {
+  margin: 15px 0;
+  color: #29243d;
+}
+
+.favorites-page__empty p {
+  margin-bottom: 25px;
+  color: #777487;
+}
+
+.favorites-page__button {
+  display: inline-block;
+  padding: 13px 24px;
+  border-radius: 9px;
+  background: #6a11cb;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.favorites-page__button:hover {
+  background: #510ba0;
+}
+
+.favorites-page__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.favorites-card {
+  overflow: hidden;
+  border: 1px solid #eeeaf5;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 5px 20px rgba(35, 20, 70, 0.06);
+}
+
+.favorites-card__image-container {
+  position: relative;
+  height: 230px;
+  background: #f0edf7;
+}
+
+.favorites-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.favorites-card__discount {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 7px 12px;
+  border-radius: 7px;
+  background: #ff7a00;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.favorites-card__remove {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+  background: #fff;
+  color: #e53965;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.favorites-card__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.favorites-card__brand {
+  color: #6a11cb;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.favorites-card__name {
+  min-height: 48px;
+  margin: 10px 0;
+  color: #29243d;
+  font-size: 18px;
+}
+
+.favorites-card__prices {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.favorites-card__original-price {
+  color: #999;
+  font-size: 13px;
+  text-decoration: line-through;
+}
+
+.favorites-card__discount-price {
+  color: #6a11cb;
+  font-size: 21px;
+}
+
+.favorites-card__category {
+  margin-bottom: 18px;
+  color: #777487;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.favorites-card__button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #6a11cb;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.favorites-card__button:hover {
+  background: #510ba0;
+}
+
+.favorites-card__button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 900px) {
+  .favorites-page__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .favorites-page {
+    padding: 45px 16px 65px;
+  }
+
+  .favorites-page__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .favorites-card__image-container {
+    height: 220px;
+  }
+}

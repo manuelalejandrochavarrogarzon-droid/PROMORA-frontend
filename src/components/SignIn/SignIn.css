@@ -1,0 +1,250 @@
+.signin {
+  width: 100%;
+  min-height: 75vh;
+  padding: 75px 6%;
+  background: linear-gradient(135deg, #f5f0ff, #ffffff);
+  display: flex;
+  align-items: center;
+}
+
+.signin__container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 0.85fr;
+  align-items: center;
+  gap: 75px;
+}
+
+/* INFORMACIÓN */
+
+.signin__eyebrow {
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.signin__title {
+  max-width: 550px;
+  margin-top: 20px;
+  color: var(--color-dark);
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.signin__title span {
+  color: var(--color-secondary);
+}
+
+.signin__description {
+  max-width: 500px;
+  margin-top: 22px;
+  color: var(--color-text-secondary);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.signin__benefit {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 23px;
+}
+
+.signin__benefit span {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  color: var(--color-secondary);
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(49, 20, 92, 0.08);
+}
+
+.signin__benefit p {
+  color: var(--color-dark);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* TARJETA */
+
+.signin__card {
+  width: 100%;
+  padding: 40px;
+  background-color: white;
+  border: 1px solid #eee8f7;
+  border-radius: 22px;
+  box-shadow: 0 12px 35px rgba(49, 20, 92, 0.09);
+}
+
+.signin__logo {
+  color: var(--color-primary);
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.signin__logo span {
+  color: var(--color-secondary);
+}
+
+.signin__header {
+  margin-top: 30px;
+}
+
+.signin__header h2 {
+  color: var(--color-dark);
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.signin__header p {
+  margin-top: 9px;
+  color: var(--color-text-secondary);
+  font-size: 13px;
+}
+
+/* FORMULARIO */
+
+.signin__form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.signin__field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.signin__field label {
+  color: var(--color-dark);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.signin__field input {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  background-color: #faf9fc;
+  border: 1px solid #e9e3f2;
+  border-radius: 9px;
+  color: var(--color-dark);
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition:
+    border-color 0.3s,
+    box-shadow 0.3s;
+}
+
+.signin__field input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(101, 23, 181, 0.08);
+}
+
+.signin__button {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #5416a0, #7619c9);
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.signin__button:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(84, 22, 160, 0.25);
+}
+
+.signin__button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.signin__error {
+  padding: 11px;
+  background-color: #fff0f0;
+  color: #c62828;
+  border-radius: 7px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* ENLACES */
+
+.signin__footer {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.signin__footer p {
+  color: var(--color-text-secondary);
+  font-size: 12px;
+}
+
+.signin__footer a {
+  color: var(--color-primary);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.signin__back {
+  display: block;
+  margin-top: 25px;
+  color: var(--color-text-secondary);
+  font-size: 12px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.signin__back:hover {
+  color: var(--color-primary);
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 900px) {
+  .signin__container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .signin__information {
+    max-width: 650px;
+  }
+
+  .signin__card {
+    max-width: 650px;
+  }
+}
+
+@media screen and (max-width: 550px) {
+  .signin {
+    padding: 45px 5%;
+  }
+
+  .signin__card {
+    padding: 25px;
+  }
+
+  .signin__title {
+    font-size: 32px;
+  }
+}

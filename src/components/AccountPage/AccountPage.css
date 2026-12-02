@@ -1,0 +1,285 @@
+.account-page {
+  width: 100%;
+  min-height: 70vh;
+  padding: 65px 24px 90px;
+  background: #f8f9fc;
+}
+
+.account-page__container {
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.account-page__heading {
+  margin-bottom: 35px;
+}
+
+.account-page__eyebrow {
+  color: #ff7a00;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.account-page__title {
+  margin: 12px 0;
+  color: #29243d;
+  font-size: clamp(32px, 5vw, 44px);
+  font-weight: 900;
+}
+
+.account-page__title span {
+  color: #6a11cb;
+}
+
+.account-page__description {
+  color: #777487;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.account-card {
+  padding: 35px;
+  border: 1px solid #eeeaf5;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 8px 30px rgba(35, 20, 70, 0.06);
+}
+
+.account-card__header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #eeeaf5;
+}
+
+.account-card__avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background: #ede8ff;
+  color: #6a11cb;
+  font-size: 32px;
+  font-weight: 900;
+}
+
+.account-card__header h2 {
+  margin: 0 0 8px;
+  color: #29243d;
+  font-size: 22px;
+}
+
+.account-card__role {
+  color: #6a11cb;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.account-card__section {
+  padding: 28px 0;
+  border-bottom: 1px solid #eeeaf5;
+}
+
+.account-card__section h3 {
+  margin: 0 0 25px;
+  color: #29243d;
+  font-size: 18px;
+}
+
+.account-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 22px;
+}
+
+.account-form__field:last-child {
+  margin-bottom: 0;
+}
+
+.account-form__field label {
+  color: #49445a;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.account-form__field input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #e4e0ed;
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  color: #29243d;
+  font-size: 15px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.account-form__field input:focus {
+  border-color: #6a11cb;
+  box-shadow: 0 0 0 3px rgba(106, 17, 203, 0.1);
+}
+
+.account-form__field input:disabled {
+  background: #f8f7fb;
+  color: #777487;
+  cursor: not-allowed;
+}
+
+.account-form__field input:not(:disabled) {
+  cursor: text;
+}
+
+.account-form__field input::placeholder {
+  color: #aaa5b8;
+}
+
+.account-form__field small {
+  color: #999;
+  font-size: 12px;
+}
+
+/* ACCIONES */
+
+.account-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 28px;
+}
+
+.account-page__button,
+.account-page__cancel {
+  padding: 13px 23px;
+  border: none;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.account-page__button {
+  background: #6a11cb;
+  color: #fff;
+}
+
+.account-page__button:hover {
+  background: #510ba0;
+  transform: translateY(-1px);
+}
+
+.account-page__cancel {
+  background: #f0edf7;
+  color: #514a63;
+}
+
+.account-page__cancel:hover {
+  background: #e4def0;
+}
+
+.account-page__button:disabled,
+.account-page__cancel:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* MENSAJES */
+
+.account-page__success,
+.account-page__error {
+  margin-top: 22px;
+  padding: 13px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.account-page__success {
+  background: #e9f8ef;
+  color: #21834a;
+}
+
+.account-page__error {
+  background: #fff0f0;
+  color: #c62828;
+}
+
+/* SEGURIDAD DE LA CUENTA */
+
+.account-security {
+  padding-top: 32px;
+  border-bottom: none;
+}
+
+.account-security h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.account-security h3::before {
+  content: "🔒";
+  font-size: 18px;
+}
+
+.account-security__description {
+  margin: -12px 0 25px;
+  color: #777487;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.account-security .account-form__field {
+  max-width: 100%;
+}
+
+.account-security .account-card__actions {
+  padding-top: 8px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .account-page {
+    padding: 45px 16px 65px;
+  }
+
+  .account-card {
+    padding: 23px 18px;
+  }
+
+  .account-card__header h2 {
+    font-size: 18px;
+  }
+
+  .account-card__avatar {
+    width: 60px;
+    height: 60px;
+    font-size: 25px;
+  }
+
+  .account-card__actions {
+    flex-direction: column;
+  }
+
+  .account-page__button,
+  .account-page__cancel {
+    width: 100%;
+  }
+
+  .account-security__description {
+    font-size: 13px;
+  }
+}

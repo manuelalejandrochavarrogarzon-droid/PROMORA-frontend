@@ -1,0 +1,359 @@
+.hero {
+  width: 100%;
+  min-height: 390px;
+  padding: 45px 7%;
+
+  overflow: hidden;
+
+  background: linear-gradient(110deg, #f5edff 0%, #eadbff 55%, #d9baff 100%);
+}
+
+.hero__container {
+  max-width: 1400px;
+  min-height: 300px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* CONTENIDO */
+
+.hero__content {
+  flex: 1;
+  max-width: 540px;
+  z-index: 2;
+}
+
+.hero__label {
+  display: inline-block;
+  margin-bottom: 15px;
+
+  color: var(--color-primary);
+
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.hero__title {
+  color: var(--color-dark);
+
+  font-family: var(--font-primary);
+  font-size: clamp(38px, 5vw, 60px);
+  font-weight: 800;
+  line-height: 1.12;
+}
+
+.hero__title span {
+  display: inline-block;
+  padding: 0 10px;
+
+  color: white;
+
+  background: linear-gradient(90deg, var(--color-secondary), #e52e91);
+
+  border-radius: 12px;
+}
+
+.hero__description {
+  max-width: 430px;
+  margin-top: 20px;
+
+  color: var(--color-dark);
+
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* BOTÓN */
+
+.hero__button {
+  width: fit-content;
+  margin-top: 25px;
+  padding: 14px 24px;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  background: linear-gradient(90deg, var(--color-secondary), #ff9b24);
+
+  color: white;
+
+  border-radius: 30px;
+
+  font-weight: 700;
+  font-size: 15px;
+
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.hero__button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(255, 122, 0, 0.3);
+}
+
+.hero__button span {
+  font-size: 22px;
+}
+
+/* INDICADORES */
+
+.hero__indicators {
+  display: flex;
+  gap: 9px;
+  margin-top: 30px;
+}
+
+.hero__indicator {
+  width: 10px;
+  height: 10px;
+
+  background-color: #c6a9e9;
+  border-radius: 50%;
+}
+
+.hero__indicator--active {
+  background-color: var(--color-primary);
+}
+
+/* ELEMENTOS VISUALES */
+
+.hero__visual {
+  position: relative;
+
+  flex: 1;
+  min-height: 310px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero__decoration {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.hero__decoration--one {
+  width: 280px;
+  height: 280px;
+
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.hero__decoration--two {
+  width: 210px;
+  height: 210px;
+
+  border: 2px dashed rgba(106, 17, 203, 0.2);
+}
+
+/* TELÉFONO */
+
+.hero__phone {
+  position: relative;
+  z-index: 2;
+
+  width: 155px;
+  height: 275px;
+  padding: 9px;
+
+  background-color: #24134f;
+
+  border: 4px solid #160b32;
+  border-radius: 27px;
+
+  transform: rotate(-9deg);
+
+  box-shadow: 0 20px 40px rgba(36, 19, 79, 0.25);
+}
+
+.hero__phone-camera {
+  position: absolute;
+  z-index: 3;
+
+  top: 12px;
+  left: 50%;
+
+  width: 45px;
+  height: 10px;
+
+  background-color: #160b32;
+  border-radius: 10px;
+
+  transform: translateX(-50%);
+}
+
+.hero__phone-screen {
+  height: 100%;
+  padding: 35px 8px 10px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(160deg, #8b37e8, #5426c8, #24134f);
+
+  color: white;
+  border-radius: 17px;
+  text-align: center;
+}
+
+.hero__phone-logo {
+  width: 55px;
+  height: 55px;
+  margin-bottom: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: white;
+  color: var(--color-primary);
+
+  border-radius: 15px;
+
+  font-size: 35px;
+  font-weight: 800;
+}
+
+.hero__phone-screen strong {
+  font-family: var(--font-primary);
+  font-size: 15px;
+}
+
+.hero__phone-screen p {
+  margin-top: 7px;
+  font-size: 9px;
+}
+
+.hero__phone-discount {
+  margin-top: 15px;
+  padding: 7px 12px;
+
+  background-color: var(--color-secondary);
+
+  border-radius: 9px;
+
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.hero__phone-message {
+  margin-top: 10px;
+  font-size: 9px;
+}
+
+/* ETIQUETA DE DESCUENTO */
+
+.hero__discount-tag {
+  position: absolute;
+  z-index: 3;
+
+  top: 25px;
+  right: 0;
+
+  width: 150px;
+  height: 125px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(135deg, #ff9b24, var(--color-secondary));
+
+  color: white;
+
+  border-radius: 18px;
+  transform: rotate(10deg);
+
+  box-shadow: 0 12px 25px rgba(255, 122, 0, 0.25);
+}
+
+.hero__discount-tag strong {
+  font-size: 42px;
+  font-weight: 800;
+}
+
+.hero__discount-tag span {
+  font-size: 11px;
+  font-weight: 800;
+}
+
+/* DECORACIONES */
+
+.hero__spark {
+  position: absolute;
+  color: var(--color-secondary);
+  font-size: 38px;
+}
+
+.hero__spark--one {
+  top: 25px;
+  left: 10%;
+}
+
+.hero__spark--two {
+  bottom: 20px;
+  right: 15%;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+  .hero {
+    padding: 40px 6%;
+  }
+
+  .hero__container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero__content {
+    max-width: 100%;
+  }
+
+  .hero__description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero__button {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero__indicators {
+    justify-content: center;
+  }
+
+  .hero__visual {
+    width: 100%;
+    min-height: 300px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .hero__title {
+    font-size: 37px;
+  }
+
+  .hero__discount-tag {
+    right: 0;
+    width: 115px;
+    height: 100px;
+  }
+
+  .hero__discount-tag strong {
+    font-size: 32px;
+  }
+}

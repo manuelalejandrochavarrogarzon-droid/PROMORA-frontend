@@ -1,0 +1,239 @@
+.header {
+  width: 100%;
+  background-color: var(--color-white);
+}
+
+/* BARRA SUPERIOR */
+
+.header__top {
+  min-height: 80px;
+  padding: 12px 4%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+/* LOGOTIPO */
+
+.header__logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.header__logo-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--color-primary), #8d35e8);
+  color: var(--color-white);
+  font-family: var(--font-primary);
+  font-size: 32px;
+  font-weight: 800;
+  border-radius: 12px;
+}
+
+.header__logo-text {
+  font-family: var(--font-primary);
+  font-size: 27px;
+  font-weight: 800;
+  color: var(--color-dark);
+}
+
+.header__logo-text span {
+  color: var(--color-secondary);
+}
+
+/* ACCIONES */
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.header__action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  color: var(--color-dark);
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.header__action:hover {
+  color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+.header__action span {
+  font-size: 23px;
+}
+
+.header__action small {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.header__merchant-link {
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+/* INICIAR SESIÓN */
+
+.header__login {
+  color: var(--color-primary);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  transition: color 0.3s;
+}
+
+.header__login:hover {
+  color: var(--color-dark);
+}
+
+/* REGISTRARSE */
+
+.header__register {
+  padding: 12px 18px;
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.header__register:hover {
+  background-color: var(--color-dark);
+}
+
+/* CERRAR SESIÓN */
+
+.header__logout {
+  padding: 10px 16px;
+  background-color: transparent;
+  color: var(--color-primary);
+  border: 1.5px solid var(--color-primary);
+  border-radius: 10px;
+  font-family: var(--font-primary);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.header__logout:hover {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+/* NAVEGACIÓN */
+
+.header__nav {
+  min-height: 44px;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  gap: 45px;
+  background: linear-gradient(90deg, var(--color-dark), var(--color-primary));
+  color: white;
+}
+
+.header__nav-link {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.3s;
+  white-space: nowrap;
+}
+
+.header__nav-link:hover {
+  color: var(--color-secondary);
+}
+
+.header__nav-link--active {
+  border-bottom: 3px solid var(--color-secondary);
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 1000px) {
+  .header__top {
+    flex-wrap: wrap;
+  }
+
+  .header__actions {
+    gap: 15px;
+  }
+
+  .header__nav {
+    gap: 20px;
+    overflow-x: auto;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .header__top {
+    padding: 12px 4%;
+    gap: 12px;
+  }
+
+  .header__logo-text {
+    font-size: 21px;
+  }
+
+  .header__logo-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 27px;
+  }
+
+  .header__actions {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .header__action small {
+    font-size: 9px;
+  }
+
+  .header__register {
+    padding: 10px;
+    font-size: 11px;
+  }
+
+  .header__logout {
+    padding: 8px 10px;
+    font-size: 10px;
+  }
+
+  .header__nav {
+    gap: 22px;
+    padding: 0 15px;
+  }
+
+  .header__nav-link {
+    font-size: 12px;
+    white-space: nowrap;
+  }
+}
