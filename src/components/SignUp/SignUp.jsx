@@ -64,8 +64,10 @@ function SignUp() {
             "¡Tu cuenta fue creada correctamente! Ahora puedes iniciar sesión.",
         },
       });
-    } catch (error) {
-      setError(error.message || "No fue posible crear tu cuenta.");
+    } catch {
+      setError(
+        "No fue posible crear tu cuenta. Verifica tus datos e inténtalo nuevamente. Si el correo ya está registrado, utiliza otro.",
+      );
     } finally {
       setLoading(false);
     }

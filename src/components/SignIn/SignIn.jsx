@@ -27,18 +27,31 @@ function SignIn() {
   const handleSubmit = async (event) => {
     event.preventDefault();
     setError("");
+
+    if (!formData.email.trim() || !formData.password) {
+      setError("Por favor, completa todos los campos.");
+      return;
+    }
+
     setLoading(true);
 
     try {
-      const user = await login(formData);
+      const user = await login({
+        email: formData.email.trim(),
+        password: formData.password,
+      });
 
       if (user.role === "merchant") {
         navigate("/merchant/dashboard");
+      } else if (user.role === "admin") {
+        navigate("/admin/dashboard");
       } else {
         navigate("/");
       }
-    } catch (error) {
-      setError(error.message || "No fue posible iniciar sesión.");
+    } catch {
+      setError(
+        "No pudimos iniciar sesión. Verifica tu correo y contraseña e inténtalo nuevamente.",
+      );
     } finally {
       setLoading(false);
     }
